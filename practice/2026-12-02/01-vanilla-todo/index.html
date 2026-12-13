@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>바닐라 투두</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="todo">
+    <h1>할 일</h1>
+
+    <form id="todo-form">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="할 일을 입력하세요"
+        autocomplete="off"
+      />
+      <button type="submit">추가</button>
+    </form>
+
+    <ul id="todo-list">
+      <!--
+        JS로 추가할 항목 모양 예시:
+        <li>
+          <span>장보기</span>
+          <button type="button">삭제</button>
+        </li>
+      -->
+    </ul>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
