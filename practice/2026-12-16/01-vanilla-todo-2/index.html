@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>바닐라 투두 ②</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="todo">
+    <h1>할 일</h1>
+
+    <form id="todo-form">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="할 일을 입력하세요"
+        autocomplete="off"
+      />
+      <button type="submit">추가</button>
+    </form>
+
+    <div id="todo-filter">
+      <button type="button" data-filter="all" class="active">전체</button>
+      <button type="button" data-filter="active">진행 중</button>
+      <button type="button" data-filter="done">완료</button>
+    </div>
+
+    <ul id="todo-list">
+      <!--
+        JS로 추가할 항목 모양 예시 (완료된 항목은 li에 done 클래스):
+        <li class="done">
+          <input type="checkbox" checked />
+          <span>장보기</span>
+          <button type="button">삭제</button>
+        </li>
+      -->
+    </ul>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
